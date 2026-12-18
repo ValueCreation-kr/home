@@ -56,6 +56,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 .burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto}
 
 /* marks */
+.mk.app{width:40px;height:40px;border-radius:22.5%;background:none;object-fit:contain;box-shadow:0 3px 8px rgba(15,23,42,.14)}
 .mk{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--bc);color:#fff;font-weight:800;font-size:13px;letter-spacing:.02em}
 .mk.lg{width:64px;height:64px;border-radius:18px;font-size:22px}
 .pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
@@ -73,7 +74,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 #net text{font-family:Pretendard,sans-serif}
 #net .flow{stroke-dasharray:3 9;animation:flow 2.8s linear infinite}
 #net .ring{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-out infinite}
-#net a:hover circle.node{filter:brightness(1.15)}
+#net a:hover .node{filter:brightness(1.1)}
 @keyframes flow{to{stroke-dashoffset:-48}}
 @keyframes pulse{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.6)}}
 
@@ -638,13 +639,14 @@ const N=[
 const byId=Object.fromEntries(B.map(b=>[b.id,b]));
 const $=i=>document.getElementById(i);
 const pill=b=>b.live?'<span class="pill live">운영 중</span>':'<span class="pill soon">준비 중</span>';
-const card=b=>`<a class="bcard" href="#${b.id}" style="--bc:${b.c}"><div class="top"><span class="mk">${b.mk}</span>${pill(b)}</div><div>${b.logo?`<img class="blogo" src="${b.logo}" alt="${b.ko} 로고">`:''}<h3>${b.en}</h3><div class="ko">${b.ko}</div></div><div class="field">${b.field}</div><p>${b.msg}</p><span class="more">자세히 보기 →</span></a>`;
+const mk=(b,c='')=>`<img class="mk app ${c}" src="assets/${b.id.replace(/-/g,'')}-app.svg" alt="" aria-hidden="true">`;
+const card=b=>`<a class="bcard" href="#${b.id}" style="--bc:${b.c}"><div class="top">${mk(b)}${pill(b)}</div><div>${b.logo?`<img class="blogo" src="${b.logo}" alt="${b.ko} 로고">`:''}<h3>${b.en}</h3><div class="ko">${b.ko}</div></div><div class="field">${b.field}</div><p>${b.msg}</p><span class="more">자세히 보기 →</span></a>`;
 const vals=()=>V.map(v=>`<div class="val"><svg viewBox="0 0 40 40" aria-hidden="true">${v[2]}</svg><h3>${v[0]}</h3><p>${v[1]}</p></div>`).join('');
 const news=n=>`<div class="news"><span class="cat">${n.cat}</span><div><h3>${n.t}</h3><p>${n.d}</p></div>${n.b?`<a class="pill soon" href="#${n.b}">브랜드 보기</a>`:'<span></span>'}</div>`;
 
 $('homeBrands').innerHTML=B.map(card).join('');
 $('bizBrands').innerHTML=B.map(card).join('');
-$('ddList').innerHTML=B.map(b=>`<a href="#${b.id}" style="--bc:${b.c}"><span class="mk">${b.mk}</span>${b.en}</a>`).join('');
+$('ddList').innerHTML=B.map(b=>`<a href="#${b.id}" style="--bc:${b.c}">${mk(b)}${b.en}</a>`).join('');
 $('footBrands').innerHTML=B.map(b=>`<li><a href="#${b.id}">${b.en}</a></li>`).join('');
 $('homeValues').innerHTML=$('aboutValues').innerHTML=$('valValues').innerHTML=vals();
 $('homeNews').innerHTML=N.slice(0,3).map(news).join('');
@@ -670,7 +672,7 @@ const net=()=>{
   s+=`<text x="${cx}" y="${cy-4}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">VALUE</text><text x="${cx}" y="${cy+20}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">CREATION</text>`;
   pts.forEach((p,i)=>{
     const below=p.y>=cy-20, ly=below?p.y+56:p.y-62, w=p.b.en.split(' '), k=Math.ceil(w.length/2), l1=w.slice(0,k).join(' '), l2=w.slice(k).join(' ');
-    s+=`<a href="#${p.b.id}" aria-label="${p.b.en}"><circle class="ring" cx="${p.x}" cy="${p.y}" r="34" fill="none" stroke="${p.b.c}" stroke-width="2" style="animation-delay:${i*.5}s"/><circle class="node" cx="${p.x}" cy="${p.y}" r="34" fill="${p.b.c}"/><text x="${p.x}" y="${p.y+6}" text-anchor="middle" fill="#fff" font-size="17" font-weight="800">${p.b.mk}</text><text class="lbl" x="${p.x}" y="${ly}" text-anchor="middle" fill="rgba(255,255,255,.88)" font-size="14" font-weight="700" letter-spacing=".5"><tspan x="${p.x}">${l1}</tspan><tspan x="${p.x}" dy="1.2em">${l2}</tspan></text></a>`;
+    s+=`<a href="#${p.b.id}" aria-label="${p.b.en}"><circle class="ring" cx="${p.x}" cy="${p.y}" r="34" fill="none" stroke="${p.b.c}" stroke-width="2" style="animation-delay:${i*.5}s"/><image class="node" href="assets/${p.b.id.replace(/-/g,'')}-app.svg" x="${p.x-32}" y="${p.y-32}" width="64" height="64"/><text class="lbl" x="${p.x}" y="${ly}" text-anchor="middle" fill="rgba(255,255,255,.88)" font-size="14" font-weight="700" letter-spacing=".5"><tspan x="${p.x}">${l1}</tspan><tspan x="${p.x}" dy="1.2em">${l2}</tspan></text></a>`;
   });
   $('net').innerHTML=s;
 };
@@ -679,14 +681,14 @@ net();
 /* brand page */
 let pendingType='';
 const brandPage=b=>{
-  const others=B.filter(x=>x!==b).map(x=>`<a href="#${x.id}" style="--bc:${x.c}"><span class="mk">${x.mk}</span>${x.en}</a>`).join('');
+  const others=B.filter(x=>x!==b).map(x=>`<a href="#${x.id}" style="--bc:${x.c}">${mk(x)}${x.en}</a>`).join('');
   const cta=b.cta?`<a class="btn btn-b" href="${b.cta.href}" ${b.cta.ext?'target="_blank" rel="noopener"':''} ${b.cta.type?`data-type="${b.cta.type}" data-brand="${b.en}"`:''}>${b.cta.label} →</a>`:'';
   const feat=b.feat?`<div class="feat">${b.feat.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`:'';
   const tiers=b.tiers?`<div class="grp" style="margin-top:20px"><h3>이용 방식</h3><div class="tiers"><span class="f">무료 기본 서비스</span><span>BASIC</span><span>STANDARD</span><span>PREMIUM</span><span>기업 · 세무사무소 B2B</span></div></div>`:'';
   $('v-brand').innerHTML=`
   <div class="bhero" style="--bc:${b.c}"><div class="wrap">
     <a class="back" href="#business">← BUSINESS</a>
-    ${b.logoW?`<img class="blogo" src="${b.logoW}" alt="${b.ko} 로고">`:''}<div class="id">${b.logoW?'':`<span class="mk lg">${b.mk}</span>`}<div><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><h1>${b.en}</h1>${pill(b)}</div><div class="sub">${b.ko} · ${b.field}</div></div></div>
+    ${b.logoW?`<img class="blogo" src="${b.logoW}" alt="${b.ko} 로고">`:''}<div class="id">${b.logoW?'':`${mk(b,'lg')}`}<div><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><h1>${b.en}</h1>${pill(b)}</div><div class="sub">${b.ko} · ${b.field}</div></div></div>
     <blockquote>"${b.msg}"</blockquote>
     <p class="desc">${b.desc}</p>
     <div class="acts">${cta}<a class="btn btn-line" href="#contact" data-type="서비스 이용 문의" data-brand="${b.en}">문의하기</a></div>
