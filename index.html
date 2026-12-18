@@ -331,10 +331,9 @@ footer a:hover{color:#fff}
         <p class="lead">가치창출의 주요 연혁입니다.</p>
       </div>
       <div class="hist">
-        <!-- TODO: 실제 연혁(연도·월과 내용)으로 교체하세요 -->
-        <div><b>SAVE THE MONEY</b><span>경정청구 간편인증 환급 조회 서비스 운영</span></div>
-        <div><b>VALUE CREATION</b><span>가치창출 공식 홈페이지 오픈</span></div>
-        <div><b class="blank">연도 · 월</b><span class="blank">법인 설립 등 연혁 내용을 입력해 주세요</span></div>
+        <div><b>2024. 10. 17</b><span>(주)가치창출 법인 설립</span></div>
+        <div><b>2025. 11. 01</b><span>SAVE THE MONEY(세이브더머니) 출시 · 경정청구 간편인증 환급 조회 서비스</span></div>
+        <div><b>2026. 12</b><span>가치창출 공식 홈페이지 오픈</span></div>
       </div>
     </div>
   </section>
@@ -387,14 +386,13 @@ footer a:hover{color:#fff}
       <div>
         <span class="kicker">회사 정보</span>
         <h2 style="font-size:30px">가치창출 VALUE CREATION</h2>
-        <!-- TODO: 대표자, 이메일, 주소를 실제 정보로 교체하세요 -->
         <div class="info">
           <div><b>상호</b><span>(주)가치창출</span></div>
           <div><b>사업자등록번호</b><span>363-86-03576</span></div>
           <div><b>전화</b><span><a href="tel:01030383493">010-3038-3493</a></span></div>
-          <div><b>대표자</b><span class="blank">입력 예정</span></div>
-          <div><b>이메일</b><span class="blank">입력 예정</span></div>
-          <div><b>주소</b><span class="blank">입력 예정</span></div>
+          <div><b>대표자</b><span>김기현</span></div>
+          <div><b>이메일</b><span><a href="mailto:vcreation0237@gmail.com">vcreation0237@gmail.com</a></span></div>
+          <div><b>주소</b><span>서울특별시 마포구 토정로 320, 7층 702호</span></div>
         </div>
       </div>
       <div>
@@ -428,8 +426,9 @@ footer a:hover{color:#fff}
             <div style="display:flex;gap:10px;flex-wrap:wrap">
               <button type="button" class="btn btn-main" id="copyBtn">내용 복사</button>
               <a class="btn btn-dark" href="tel:01030383493">010-3038-3493 전화하기</a>
+              <a class="btn btn-dark" id="mailBtn" href="mailto:vcreation0237@gmail.com">이메일 보내기</a>
             </div>
-            <p class="note">아직 온라인 접수가 연결되지 않아 자동으로 전송되지는 않습니다. 복사한 내용을 문자로 보내시거나 전화로 문의해 주세요.</p>
+            <p class="note">아직 온라인 접수가 연결되지 않아 자동으로 전송되지는 않습니다. 복사한 내용을 문자나 이메일(vcreation0237@gmail.com)로 보내시거나 전화로 문의해 주세요.</p>
           </div>
         </form>
       </div>
@@ -484,6 +483,7 @@ footer a:hover{color:#fff}
     <table class="ptable"><tbody>
       <tr><th>개인정보 보호책임자</th><td>대표이사</td></tr>
       <tr><th>연락처</th><td><a href="tel:01030383493">010-3038-3493</a></td></tr>
+      <tr><th>이메일</th><td><a href="mailto:vcreation0237@gmail.com">vcreation0237@gmail.com</a></td></tr>
     </tbody></table>
 
     <h2>제11조 (권익침해 구제 방법)</h2>
@@ -566,7 +566,7 @@ footer a:hover{color:#fff}
       <div>
         <img class="logo-w" src="assets/valuecreation-logo.png" alt="가치창출" width="160" height="28" style="margin-bottom:16px">
         <p>새로운 가치를 만들고, 가능성을 현실로.</p>
-        <p style="margin-top:14px">(주)가치창출 · 사업자등록번호 363-86-03576<br>문의 010-3038-3493</p>
+        <p style="margin-top:14px">(주)가치창출 · 대표 김기현 · 사업자등록번호 363-86-03576<br>서울특별시 마포구 토정로 320, 7층 702호<br>문의 010-3038-3493 · <a href="mailto:vcreation0237@gmail.com" style="color:inherit">vcreation0237@gmail.com</a></p>
       </div>
       <div><h4>BUSINESS</h4><ul id="footBrands"></ul></div>
       <div><h4>COMPANY</h4><ul>
@@ -723,7 +723,7 @@ $('cform').addEventListener('submit',e=>{
   if(!$('ct-agree').checked){$('ct-err').textContent='개인정보 처리방침에 동의해 주세요.';return}
   $('ct-err').textContent='';
   const t=`[${$('ct-type').value}] ${$('ct-brand').value}\n이름: ${$('ct-name').value}\n회사명: ${$('ct-company').value||'-'}\n연락처: ${$('ct-phone').value}\n이메일: ${$('ct-email').value||'-'}\n\n${$('ct-msg').value}`;
-  $('done-text').textContent=t;$('done').classList.add('on');
+  $('done-text').textContent=t;$('mailBtn').href='mailto:vcreation0237@gmail.com?subject='+encodeURIComponent('[가치창출 문의] '+$('ct-type').value)+'&body='+encodeURIComponent(t);$('done').classList.add('on');
 });
 $('copyBtn').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText($('done-text').textContent);$('copyBtn').textContent='복사됨'}catch(err){$('copyBtn').textContent='복사할 수 없어요. 직접 선택해 복사해 주세요'}
