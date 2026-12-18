@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>가치창출 VALUE CREATION</title>
+<meta name="claude:search" content="가치창출(VALUE CREATION)의 공식 기업 홈페이지입니다. SAVE THE MONEY, PLAN THE MONEY, MAKE THE WORK, PLAY THE CONTENT, MARKETING THE BUSINESS 다섯 사업 브랜드와 기업 소개, 핵심 가치, 소식, 문의 양식을 담았습니다. 네이비와 민트 톤의 미니멀한 IT 기업 사이트로, 브랜드를 선으로 잇는 그래픽이 첫 화면에 있습니다.">
+<meta name="description" content="가치창출은 세무·IT 솔루션·디지털 콘텐츠·마케팅을 연결해 새로운 가치를 만드는 종합 비즈니스 기업입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+  --navy:#1c1238;--deep:#2b1a55;--mint:#c4a7ff;--blue:light-dark(#6a2c9e,#c4a7ff);--purple:#6a2c9e;
+  --bg:light-dark(#ffffff,#0b1424);--soft:light-dark(#f3f6fa,#0f1b30);--card:light-dark(#ffffff,#13213b);
+  --ink:light-dark(#0f1b2d,#e7edf6);--muted:light-dark(#5a6678,#9aa8bd);--line:light-dark(#e2e8f0,#22324f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:104px 0}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+.kicker{display:block;font-size:15px;font-weight:700;color:var(--blue);margin-bottom:12px}
+.lead{font-size:17px;color:var(--muted);max-width:640px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-main{background:var(--mint);color:#1c1238}
+.btn-main:hover{background:#d9c7ff}
+.btn-line{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn-dark{background:var(--purple);color:#fff}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid var(--line)}
+.logo-img{height:30px;width:auto;display:block}
+.logo-w{height:28px;width:auto;display:block;filter:brightness(0) invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo-img{filter:brightness(0) invert(1)}}
+:root[data-theme=dark] .logo-img{filter:brightness(0) invert(1)}
+.blogo{height:26px;width:auto;max-width:100%;object-fit:contain;object-position:left}
+.bhero .blogo{display:block;height:clamp(40px,6vw,64px);margin-bottom:18px}
+.nav{display:flex;align-items:center;gap:24px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo small{font-size:11px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.55);display:block;line-height:1}
+.menu{display:flex;gap:4px;margin-left:auto;align-items:center}
+.menu>a,.menu .dd>a{display:block;padding:10px 14px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--muted);border-radius:8px}
+.menu a:hover,.menu a.on{color:var(--ink)}
+.menu a.on{box-shadow:inset 0 -2px 0 var(--purple)}
+.dd{position:relative}
+.dd-list{position:absolute;top:100%;left:0;min-width:260px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 20px 40px -18px rgba(0,0,0,.35);display:none}
+.dd:hover .dd-list,.dd:focus-within .dd-list{display:block}
+.dd-list a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-size:14px;font-weight:700}
+.dd-list a:hover{background:var(--soft)}
+.burger{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto}
+
+/* marks */
+.mk{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--bc);color:#fff;font-weight:800;font-size:13px;letter-spacing:.02em}
+.mk.lg{width:64px;height:64px;border-radius:18px;font-size:22px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.pill.live{background:color-mix(in srgb,var(--purple) 14%,transparent);color:var(--blue)}
+.pill.soon{border:1px solid var(--line);color:var(--muted)}
+
+/* hero */
+.hero{background:radial-gradient(900px 520px at 85% 10%,#4a2a8c 0%,transparent 65%),var(--navy);color:#fff;padding:72px 0 88px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:800;line-height:1.12}
+.hero p{font-size:18px;color:rgba(255,255,255,.72);margin-top:22px;max-width:520px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.eng{font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--mint);margin-bottom:18px;display:block}
+#net{width:100%;height:auto;display:block;max-height:560px}
+#net text{font-family:Pretendard,sans-serif}
+#net .flow{stroke-dasharray:3 9;animation:flow 2.8s linear infinite}
+#net .ring{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-out infinite}
+#net a:hover circle.node{filter:brightness(1.15)}
+@keyframes flow{to{stroke-dashoffset:-48}}
+@keyframes pulse{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.6)}}
+
+/* home blocks */
+.about-home .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.kw span{padding:8px 16px;border-radius:999px;background:var(--soft);font-weight:700;font-size:14px}
+.biz-sec{background:var(--soft)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.bcard{position:relative;display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
+.bcard::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:var(--bc);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.bcard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(10,26,51,.45)}
+.bcard:hover::after{transform:scaleX(1)}
+.bcard .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.bcard h3{font-size:18px;font-weight:800;letter-spacing:.01em}
+.bcard .ko{font-size:13px;color:var(--muted);margin-top:2px}
+.bcard .field{font-weight:700;font-size:15px}
+.bcard p{font-size:14px;color:var(--muted)}
+.bcard .more{margin-top:auto;font-size:14px;font-weight:700;color:var(--bc)}
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.val{border-radius:18px;padding:32px 26px;background:var(--navy);color:#fff;min-height:220px;display:flex;flex-direction:column}
+.val svg{width:40px;height:40px;margin-bottom:auto;stroke:var(--mint);fill:none;stroke-width:1.8}
+.val h3{font-size:20px;letter-spacing:.06em;margin-top:28px}
+.val p{color:rgba(255,255,255,.68);font-size:15px;margin-top:6px}
+.news-list{display:grid;gap:0;border-top:2px solid var(--ink)}
+.news{display:grid;grid-template-columns:130px 1fr auto;gap:24px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line)}
+.news .cat{font-size:13px;font-weight:700;color:var(--blue)}
+.news h3{font-size:18px;font-weight:700}
+.news p{font-size:14px;color:var(--muted);margin-top:4px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.cta{background:var(--deep);color:#fff;text-align:center}
+.cta h2{max-width:760px;margin:0 auto}
+.cta p{color:rgba(255,255,255,.7);margin:18px auto 32px;max-width:560px}
+
+/* sub pages */
+.phero{background:var(--navy);color:#fff;padding:80px 0 72px}
+.phero h1{font-size:clamp(36px,5vw,56px);font-weight:800}
+.phero p{color:rgba(255,255,255,.7);font-size:17px;margin-top:14px;max-width:640px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.prose p{font-size:17px;margin-bottom:18px}
+.vm{display:grid;gap:16px}
+.vm div{background:var(--soft);border-radius:18px;padding:28px}
+.vm b{display:block;font-size:13px;letter-spacing:.14em;color:var(--blue);margin-bottom:8px}
+.vm span{font-size:20px;font-weight:700;line-height:1.45}
+.hist{border-left:2px solid var(--line);margin-top:32px;padding-left:24px;display:grid;gap:22px}
+.hist div{position:relative}
+.hist div::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--purple)}
+.hist b{display:block;font-size:15px}
+.hist span{color:var(--muted);font-size:15px}
+.blank{color:var(--muted);font-style:italic}
+
+/* brand page */
+.bhero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy) 55%,color-mix(in srgb,var(--bc) 55%,var(--navy)) 100%);color:#fff;padding:64px 0 80px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:rgba(255,255,255,.7);margin-bottom:18px}
+.bhero .id{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.bhero h1{font-size:clamp(34px,5.4vw,62px);font-weight:800;letter-spacing:.01em}
+.bhero .sub{margin-top:10px;font-size:17px;color:rgba(255,255,255,.75)}
+.bhero blockquote{font-size:clamp(22px,2.8vw,30px);font-weight:700;margin-top:40px;padding-left:20px;border-left:4px solid var(--bc);line-height:1.4}
+.bhero .desc{max-width:640px;margin-top:18px;color:rgba(255,255,255,.75);font-size:17px}
+.bhero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.bhero .pill.live{color:#d9c7ff;background:rgba(196,167,255,.18)}
+.bhero .pill.soon{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.3)}
+.bhero .btn-b{background:var(--bc);color:#fff}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.grp h3{font-size:19px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.grp ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.grp li{display:flex;gap:10px;font-size:15px}
+.grp li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--bc);margin-top:9px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-bottom:40px}
+.feat div{border-radius:16px;padding:22px;background:color-mix(in srgb,var(--bc) 12%,var(--card))}
+.feat b{display:block;font-size:22px;font-weight:800;color:var(--bc)}
+.feat span{font-size:14px;color:var(--muted)}
+.tiers{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tiers span{padding:10px 18px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:14px;background:var(--card)}
+.tiers span.f{background:var(--bc);border-color:var(--bc);color:#fff}
+.others{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.others a{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:14px;border:1px solid var(--line);font-weight:700;font-size:14px;background:var(--card)}
+
+/* news page */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--purple);border-color:var(--purple);color:#fff}
+
+/* contact */
+.info{display:grid;gap:14px;margin-top:32px}
+.info div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.info b{font-size:14px}
+.info span{color:var(--muted)}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:36px;display:grid;gap:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:8px;font-size:14px;font-weight:700}
+input,select,textarea{font-size:16px;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+textarea{min-height:140px;resize:vertical}
+.agree{display:flex;align-items:center;gap:10px;font-weight:500;font-size:14px}
+.agree input{width:20px;min-height:20px;height:20px}
+.agree a{text-decoration:underline}
+#done{display:none;border-radius:16px;padding:22px;background:var(--soft);border:1px solid var(--line)}
+#done.on{display:block}
+#done pre{white-space:pre-wrap;font:14px/1.6 Pretendard,sans-serif;margin:12px 0;color:var(--muted)}
+
+footer{background:#120a24;color:rgba(255,255,255,.6);padding:56px 0 40px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:14px;margin-bottom:14px;letter-spacing:.06em}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.view{display:none}.view.on{display:block}
+
+@media(max-width:980px){
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 20px;gap:0}
+  .menu.open{display:flex}
+  .menu>a,.menu .dd>a{padding:14px 8px}
+  .dd-list{position:static;display:block;background:transparent;border:0;box-shadow:none;color:var(--ink);padding:0 0 8px 8px}
+  .dd-list a:hover{background:var(--soft)}
+  .burger{display:block}
+  .hero .wrap,.about-home .wrap,.two{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+  section{padding:80px 0}
+}
+@media(max-width:600px){
+  .vgrid,.row,.fgrid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr;gap:6px}
+  .news .pill{justify-self:start}
+  form{padding:24px}
+  .info div{grid-template-columns:1fr;gap:2px}
+  .hero{padding-top:48px}
+  #net .lbl{font-size:21px}
+  #net{margin:0 -8px;width:calc(100% + 16px)}
+  .val{min-height:0;padding:24px}
+  .val h3{margin-top:16px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo" aria-label="가치창출 홈">
+      <img class="logo-img" src="assets/valuecreation-logo.png" alt="가치창출" width="172" height="30">
+    </a>
+    <nav class="menu" id="menu" aria-label="주 메뉴">
+      <a href="#home" data-r="home">HOME</a>
+      <a href="#about" data-r="about">ABOUT US</a>
+      <div class="dd"><a href="#business" data-r="business">BUSINESS</a><div class="dd-list" id="ddList"></div></div>
+      <a href="#our-value" data-r="our-value">OUR VALUE</a>
+      <a href="#news" data-r="news">NEWS</a>
+      <a href="#contact" data-r="contact">CONTACT</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eng">VALUE CREATION</span>
+        <h1>새로운 가치를 만들고,<br>가능성을 현실로.</h1>
+        <p>세무, IT 솔루션, 콘텐츠, 마케팅을 통해 기업과 사람의 더 나은 내일을 만들어갑니다.</p>
+        <div class="acts">
+          <a href="#business" class="btn btn-main">사업 브랜드 보기</a>
+          <a href="#contact" class="btn btn-line">문의하기</a>
+        </div>
+      </div>
+      <svg id="net" viewBox="-30 -10 560 540" role="img" aria-label="가치창출을 중심으로 연결된 다섯 사업 브랜드"></svg>
+    </div>
+  </section>
+
+  <section class="about-home">
+    <div class="wrap">
+      <div>
+        <span class="kicker">About Value Creation</span>
+        <h2>Creating New Value</h2>
+      </div>
+      <div>
+        <p class="lead" style="margin-top:0">가치창출은 다양한 분야의 전문성과 기술을 연결하여 새로운 사업 기회를 만들고, 실질적인 가치를 제공하는 기업입니다.</p>
+        <div class="kw"><span>전문성</span><span>신뢰</span><span>혁신</span><span>연결</span><span>성장</span></div>
+        <a href="#about" class="btn btn-dark" style="margin-top:28px">기업 소개 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="biz-sec">
+    <div class="wrap">
+      <div class="head-row">
+        <div><span class="kicker">Our Business</span><h2>다섯 개의 브랜드, 하나의 가치</h2></div>
+        <a href="#business" class="btn btn-dark">전체 사업 보기</a>
+      </div>
+      <div class="bgrid" id="homeBrands"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="kicker">Our Value</span>
+      <h2>가치창출이 일하는 방식</h2>
+      <div class="vgrid" id="homeValues"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head-row">
+        <div><span class="kicker">News &amp; Insights</span><h2>가치창출 소식</h2></div>
+        <a href="#news" class="btn btn-dark">전체 소식</a>
+      </div>
+      <div class="news-list" id="homeNews"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Let's Create New Value Together.</h2>
+      <p>사업 제휴, 서비스 이용, 홈페이지 제작과 마케팅까지 무엇이든 편하게 문의해 주세요.</p>
+      <a href="#contact" class="btn btn-main">문의하기</a>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about">
+  <div class="phero"><div class="wrap"><span class="eng">ABOUT US</span><h1>기존의 방식에 머무르지 않습니다</h1><p>세무 전문성을 기반으로 IT 솔루션, 디지털 콘텐츠, 마케팅으로 사업 영역을 넓혀가는 종합 비즈니스 기업입니다.</p></div></div>
+  <section>
+    <div class="wrap two">
+      <div class="prose">
+        <span class="kicker">기업 소개</span>
+        <p>가치창출은 기존의 방식에 머무르지 않고 새로운 가능성을 발견하며, 기술과 아이디어를 통해 실질적인 가치를 만들어가는 기업입니다.</p>
+        <p>세무 전문성을 기반으로 IT 솔루션, 디지털 콘텐츠, 마케팅 등 다양한 분야로 사업 영역을 확장하고 있습니다.</p>
+        <p>각 분야의 전문성과 기술을 연결하여 고객에게 새로운 경험과 더 나은 사업적 가치를 제공하는 것을 목표로 합니다.</p>
+      </div>
+      <div class="vm">
+        <div><b>VISION</b><span>새로운 가치를 만들고, 가능성을 현실로.</span></div>
+        <div><b>MISSION</b><span>각 분야의 전문성과 기술을 연결해 고객에게 새로운 경험과 더 나은 사업적 가치를 제공합니다.</span></div>
+        <div><b>DIRECTION</b><span>세무 · IT · 콘텐츠 · 마케팅을 연결하는 종합 비즈니스 기업</span></div>
+      </div>
+    </div>
+  </section>
+  <section style="background:var(--soft)">
+    <div class="wrap two">
+      <div>
+        <span class="kicker">기업 연혁</span>
+        <h2>걸어온 길</h2>
+        <p class="lead">가치창출의 주요 연혁입니다.</p>
+      </div>
+      <div class="hist">
+        <!-- TODO: 실제 연혁(연도·월과 내용)으로 교체하세요 -->
+        <div><b>SAVE THE MONEY</b><span>경정청구 간편인증 환급 조회 서비스 운영</span></div>
+        <div><b>VALUE CREATION</b><span>가치창출 공식 홈페이지 오픈</span></div>
+        <div><b class="blank">연도 · 월</b><span class="blank">법인 설립 등 연혁 내용을 입력해 주세요</span></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <span class="kicker">핵심 가치</span>
+      <h2>Our Value</h2>
+      <div class="vgrid" id="aboutValues"></div>
+    </div>
+  </section>
+</div>
+
+<!-- BUSINESS -->
+<div class="view" id="v-business">
+  <div class="phero"><div class="wrap"><span class="eng">BUSINESS</span><h1>다섯 개의 독립 브랜드</h1><p>세무, IT 솔루션, 콘텐츠, 마케팅. 각 분야의 전문성을 가진 브랜드가 하나의 가치창출로 연결됩니다.</p></div></div>
+  <section>
+    <div class="wrap">
+      <div class="head-row" style="margin-bottom:28px"><p class="lead" style="margin:0">브랜드를 선택하면 상세 소개로 이동합니다.</p><div style="display:flex;gap:8px"><span class="pill live">운영 중</span><span class="pill soon">준비 중</span></div></div>
+      <div class="bgrid" id="bizBrands"></div>
+    </div>
+  </section>
+</div>
+
+<!-- BRAND DETAIL -->
+<div class="view" id="v-brand"></div>
+
+<!-- OUR VALUE -->
+<div class="view" id="v-our-value">
+  <div class="phero"><div class="wrap"><span class="eng">OUR VALUE</span><h1>네 가지 핵심 가치</h1><p>가치창출의 모든 브랜드는 같은 가치 위에서 움직입니다.</p></div></div>
+  <section><div class="wrap"><div class="vgrid" id="valValues" style="margin-top:0"></div></div></section>
+</div>
+
+<!-- NEWS -->
+<div class="view" id="v-news">
+  <div class="phero"><div class="wrap"><span class="eng">NEWS</span><h1>News &amp; Insights</h1><p>기업 소식, 신규 서비스, 사업 진행 현황과 공지사항을 전합니다.</p></div></div>
+  <section>
+    <div class="wrap">
+      <div class="filters" id="filters"></div>
+      <div class="news-list" id="newsAll"></div>
+      <p class="note">소식은 기획안을 바탕으로 작성한 초안이며, 날짜와 세부 내용은 확정 후 반영됩니다.</p>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+  <div class="phero"><div class="wrap"><span class="eng">CONTACT</span><h1>Let's Create New Value Together.</h1><p>남겨주신 내용을 확인한 뒤 담당자가 연락드립니다.</p></div></div>
+  <section>
+    <div class="wrap two">
+      <div>
+        <span class="kicker">회사 정보</span>
+        <h2 style="font-size:30px">가치창출 VALUE CREATION</h2>
+        <!-- TODO: 대표자, 이메일, 주소를 실제 정보로 교체하세요 -->
+        <div class="info">
+          <div><b>상호</b><span>(주)가치창출</span></div>
+          <div><b>사업자등록번호</b><span>363-86-03576</span></div>
+          <div><b>전화</b><span><a href="tel:01030383493">010-3038-3493</a></span></div>
+          <div><b>대표자</b><span class="blank">입력 예정</span></div>
+          <div><b>이메일</b><span class="blank">입력 예정</span></div>
+          <div><b>주소</b><span class="blank">입력 예정</span></div>
+        </div>
+      </div>
+      <div>
+        <form id="cform" novalidate>
+          <label>문의 유형
+            <select id="ct-type" name="type">
+              <option>사업 제휴 문의</option>
+              <option>서비스 이용 문의</option>
+              <option>홈페이지 제작 및 마케팅 문의</option>
+              <option>기타 문의</option>
+            </select>
+          </label>
+          <label>관련 브랜드
+            <select id="ct-brand" name="brand"><option>선택 안 함</option></select>
+          </label>
+          <div class="row">
+            <label>이름<input id="ct-name" name="name" required autocomplete="name"></label>
+            <label>회사명<input id="ct-company" name="company" autocomplete="organization"></label>
+          </div>
+          <div class="row">
+            <label>연락처<input id="ct-phone" name="phone" type="tel" required autocomplete="tel" placeholder="010-0000-0000"></label>
+            <label>이메일<input id="ct-email" name="email" type="email" autocomplete="email"></label>
+          </div>
+          <label>문의 내용<textarea id="ct-msg" name="msg" required placeholder="궁금하신 내용을 자유롭게 적어주세요."></textarea></label>
+          <label class="agree"><input type="checkbox" id="ct-agree" required> <span><a href="#privacy">개인정보 처리방침</a>에 동의합니다.</span></label>
+          <button class="btn btn-dark" type="submit" style="justify-content:center">문의 내용 정리하기</button>
+          <p class="note" id="ct-err" style="margin:0" aria-live="polite"></p>
+          <div id="done" aria-live="polite">
+            <b>문의 내용이 정리되었습니다.</b>
+            <pre id="done-text"></pre>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button type="button" class="btn btn-main" id="copyBtn">내용 복사</button>
+              <a class="btn btn-dark" href="tel:01030383493">010-3038-3493 전화하기</a>
+            </div>
+            <p class="note">아직 온라인 접수가 연결되지 않아 자동으로 전송되지는 않습니다. 복사한 내용을 문자로 보내시거나 전화로 문의해 주세요.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PRIVACY / TERMS -->
+<div class="view" id="v-privacy">
+  <div class="phero"><div class="wrap"><span class="eng">PRIVACY</span><h1>개인정보 처리방침</h1></div></div>
+  <section><div class="wrap prose" style="max-width:820px">
+    <p>가치창출은 문의 접수를 위해 이름, 회사명, 연락처, 이메일, 문의 내용을 수집하며, 문의에 답변하는 목적으로만 이용합니다.</p>
+    <p class="blank">보유 기간, 제3자 제공, 이용자의 권리, 개인정보 보호책임자 등 세부 내용은 확정 후 게시됩니다.</p>
+  </div></section>
+</div>
+<div class="view" id="v-terms">
+  <div class="phero"><div class="wrap"><span class="eng">TERMS</span><h1>이용약관</h1></div></div>
+  <section><div class="wrap prose" style="max-width:820px"><p class="blank">이용약관은 확정 후 게시됩니다.</p></div></section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="logo-w" src="assets/valuecreation-logo.png" alt="가치창출" width="160" height="28" style="margin-bottom:16px">
+        <p>새로운 가치를 만들고, 가능성을 현실로.</p>
+        <p style="margin-top:14px">(주)가치창출 · 사업자등록번호 363-86-03576<br>문의 010-3038-3493</p>
+      </div>
+      <div><h4>BUSINESS</h4><ul id="footBrands"></ul></div>
+      <div><h4>COMPANY</h4><ul>
+        <li><a href="#about">ABOUT US</a></li><li><a href="#our-value">OUR VALUE</a></li><li><a href="#news">NEWS</a></li><li><a href="#contact">CONTACT</a></li>
+      </ul></div>
+    </div>
+    <div class="copy">
+      <span>© 2026 VALUE CREATION. All rights reserved.</span>
+      <span><a href="#privacy" style="color:#fff;font-weight:700">개인정보 처리방침</a> · <a href="#terms">이용약관</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const B=[
+ {id:'save-the-money',en:'SAVE THE MONEY',ko:'세이브 더 머니',mk:'SM',c:'#e0952b',live:true,
+  field:'경정청구 및 세금 환급 서비스',msg:'잊고 있던 가치, 다시 찾는 가치.',
+  desc:'개인과 기업이 놓치고 있던 세금 환급 기회를 찾아 실질적인 경제적 가치를 제공하는 서비스입니다.',
+  groups:[{t:'주요 서비스',items:['개인 및 법인 경정청구 대상 확인','간편인증을 통한 환급 가능성 조회','세무자료 분석 및 환급 예상액 산출','경정청구 업무 지원','환급 진행 상황 안내']}],
+  feat:[['약 3분','최근 5년 환급 여부 조회'],['설치 없이','아이폰 · 갤럭시 · PC 웹'],['카카오톡','간편인증으로 바로'],['개인 · 법인','사업자 모두 이용']],
+  cta:{label:'내 환급여부 조회하기',href:'https://valuecreation-kr.github.io/start/',ext:true},
+  logo:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczppbmtzY2FwZT0iaHR0cDovL3d3dy5pbmtzY2FwZS5vcmcvbmFtZXNwYWNlcy9pbmtzY2FwZSIgdmVyc2lvbj0iMS4xIiB3aWR0aD0iMTY0OSIgaGVpZ2h0PSIyNzgiIHZpZXdCb3g9IjAgMCAxNjQ5IDI3OCI+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXBfMSI+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDAsMjc4KSIgZD0iTTAgMjc4SDE2NDlWMEgwWiIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGlua3NjYXBlOmdyb3VwbW9kZT0ibGF5ZXIiIGlua3NjYXBlOmxhYmVsPSImI3hCODA4OyYjeEM3NzQ7JiN4QzVCNDsgMSI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwXzEpIj4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsOTAsMjYpIiBkPSJNMCAwSDIxQzM1LjY2NyAwIDQzLTcuNjY3IDQzLTIzVi04N0M0My0xMjUgNDgtMTQ3IDY3LTE2MiA3MS0xNjYgNzMtMTcyIDczLTE4MFYtMTk2QzczLTIxMS4zMzMgNjctMjE2IDU1LTIxMCAzNC0xOTkgMTktMTg0IDgtMTY1LTUtMTg0LTI1LTIwMC00Ni0yMTAtNTguNjY3LTIxNi02NS0yMTItNjUtMTk4Vi0xNzZDLTY1LTE2NC42NjctNjAtMTU2LTUwLTE1MC0yNi0xMzMtMjEtMTEwLTIxLTc5Vi0yM0MtMjEtNy42NjctMTQgMCAwIDAiIGZpbGw9IiM2YTQwOTgiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTg3LDI2KSIgZD0iTTAgMEgxN0MyNy40OTMgMCAzNi04LjUwNyAzNi0xOVYtMjA1QzM2LTIxNS40OTMgMjcuNDkzLTIyNCAxNy0yMjRIMEMtMTAuNDkzLTIyNC0xOS0yMTUuNDkzLTE5LTIwNVYtMTlDLTE5LTguNTA3LTEwLjQ5MyAwIDAgMCIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwyNTAsMjYpIiBkPSJNMCAwSDE0QzI0LjQ5MyAwIDMzLTguNTA3IDMzLTE5Vi0yMDVDMzMtMjE1LjQ5MyAyNC40OTMtMjI0IDE0LTIyNEgwQy0xMC40OTMtMjI0LTE5LTIxNS40OTMtMTktMjA1Vi0xOUMtMTktOC41MDctMTAuNDkzIDAgMCAwIiBmaWxsPSIjNmE0MDk4Ii8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDE2Miw5NSkiIGQ9Ik0wIDBIOUMxOC45NDEgMCAyNy04LjA1OSAyNy0xOFYtMzdDMjctNDYuOTQxIDE4Ljk0MS01NSA5LTU1SDBDLTkuOTQxLTU1LTE4LTQ2Ljk0MS0xOC0zN1YtMThDLTE4LTguMDU5LTkuOTQxIDAgMCAwIiBmaWxsPSIjNmE0MDk4Ii8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDM0NywxMzQpIiBkPSJNMCAwQzAtMjguMTY3IDEwLjUyMS01MSAyMy41LTUxIDM2LjQ3OS01MSA0Ny0yOC4xNjcgNDcgMCA0NyAyOC4xNjcgMzYuNDc5IDUxIDIzLjUgNTEgMTAuNTIxIDUxIDAgMjguMTY3IDAgME0tNTcgMEMtNTctNTkuNjQ3LTIwLjk1OS0xMDggMjMuNS0xMDggNjcuOTU5LTEwOCAxMDQtNTkuNjQ3IDEwNCAwIDEwNCA1OS42NDcgNjcuOTU5IDEwOCAyMy41IDEwOC0yMC45NTkgMTA4LTU3IDU5LjY0Ny01NyAwIiBmaWxsPSIjNmE0MDk4IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsNDc3LDI2KSIgZD0iTTAgMEgxOUMyOS40OTMgMCAzOC04LjUwNyAzOC0xOVYtMjA1QzM4LTIxNS40OTMgMjkuNDkzLTIyNCAxOS0yMjRIMEMtMTAuNDkzLTIyNC0xOS0yMTUuNDkzLTE5LTIwNVYtMTlDLTE5LTguNTA3LTEwLjQ5MyAwIDAgMCIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik01OTAgMTUxSDY5MlYxNjdINTkwWk01NDkgMjUySDU3MUM1ODMuNjY3IDI1MiA1OTAgMjQ1LjY2NyA1OTAgMjMzVjIxNUg2OTJWMjMzQzY5MiAyNDUuNjY3IDY5OC42NjcgMjUyIDcxMiAyNTJINzM0Qzc0OCAyNTIgNzU1IDI0NSA3NTUgMjMxVjEyNEM3NTUgMTEwIDc0OCAxMDMgNzM0IDEwM0g1NTBDNTM2IDEwMyA1MjkgMTEwIDUyOSAxMjRWMjMxQzUyOSAyNDUgNTM1LjY2NyAyNTIgNTQ5IDI1MiIgZmlsbD0iIzZhNDA5OCIgZmlsbC1ydWxlPSJldmVub2RkIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDU0NCwxOTUpIiBkPSJNMCAwSDE5OEMyMDkuNTk4IDAgMjE5LTkuNDAyIDIxOS0yMVYtMzRDMjE5LTQ1LjU5OCAyMDkuNTk4LTU1IDE5OC01NUgwQy0xMS41OTgtNTUtMjEtNDUuNTk4LTIxLTM0Vi0yMUMtMjEtOS40MDItMTEuNTk4IDAgMCAwIiBmaWxsPSIjNmE0MDk4Ii8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDgwNywyNSkiIGQ9Ik0wIDBIMTE1QzEyOSAwIDEzNi03IDEzNi0yMVYtMzRDMTM2LTQ4IDEyOS01NSAxMTUtNTVINDJWLTE2MEgxMTVDMTI5LTE2MCAxMzYtMTY3IDEzNi0xODFWLTE5NEMxMzYtMjA4IDEyOS0yMTUgMTE1LTIxNUgwQy0xNC42NjctMjE1LTIyLTIwOC0yMi0xOTRWLTIyQy0yMi03LjMzMy0xNC42NjcgMCAwIDAiIGZpbGw9IiM2YTQwOTgiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsOTgwLDI1KSIgZD0iTTAgMEgyMkMzMy4wNDYgMCA0Mi04Ljk1NCA0Mi0yMFYtMjA4QzQyLTIxOS4wNDYgMzMuMDQ2LTIyOCAyMi0yMjhIMEMtMTEuMDQ2LTIyOC0yMC0yMTkuMDQ2LTIwLTIwOFYtMjBDLTIwLTguOTU0LTExLjA0NiAwIDAgMCIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSw5MTAsMTAwKSIgZD0iTTAgMEg1NUM2NC45NDEgMCA3My04LjA1OSA3My0xOFYtMzdDNzMtNDYuOTQxIDY0Ljk0MS01NSA1NS01NUgwQy05Ljk0MS01NS0xOC00Ni45NDEtMTgtMzdWLTE4Qy0xOC04LjA1OS05Ljk0MSAwIDAgMCIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik0xMDk3IDkzSDExMjRWMTk4SDEwOTdaTTEwNjAgMjUzSDExNjRDMTE3OC42NjcgMjUzIDExODYgMjQ1LjY2NyAxMTg2IDIzMVY1OUMxMTg2IDQ1IDExNzguNjY3IDM4IDExNjQgMzhIMTA2MEMxMDQ1LjMzMyAzOCAxMDM4IDQ1IDEwMzggNTlWMjMxQzEwMzggMjQ1LjY2NyAxMDQ1LjMzMyAyNTMgMTA2MCAyNTMiIGZpbGw9IiM2YTQwOTgiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxMjI0LDI1KSIgZD0iTTAgMEgyM0MzNC4wNDYgMCA0My04Ljk1NCA0My0yMFYtMjA4QzQzLTIxOS4wNDYgMzQuMDQ2LTIyOCAyMy0yMjhIMEMtMTEuMDQ2LTIyOC0yMC0yMTkuMDQ2LTIwLTIwOFYtMjBDLTIwLTguOTU0LTExLjA0NiAwIDAgMCIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik0xMTY2IDE3OEgxMjMxVjEyMUgxMTY2WiIgZmlsbD0iIzZhNDA5OCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxMzAyLDI1KSIgZD0iTTAgMEgxOUMzMy42NjcgMCA0MS03LjMzMyA0MS0yMlYtMTYwSDEwM0MxMTcuNjY3LTE2MCAxMjUtMTY3LjMzMyAxMjUtMTgyVi0xOTRDMTI1LTIwOCAxMTcuNjY3LTIxNSAxMDMtMjE1SDBDLTE0LTIxNS0yMS0yMDgtMjEtMTk0Vi0yMkMtMjEtNy4zMzMtMTQgMCAwIDAiIGZpbGw9IiM2YTQwOTgiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTQ1NiwyNSkiIGQ9Ik0wIDBIMjFDMzIuMDQ2IDAgNDEtOC45NTQgNDEtMjBWLTIwOEM0MS0yMTkuMDQ2IDMyLjA0Ni0yMjggMjEtMjI4SDBDLTExLjA0Ni0yMjgtMjAtMjE5LjA0Ni0yMC0yMDhWLTIwQy0yMC04Ljk1NC0xMS4wNDYgMCAwIDAiIGZpbGw9IiM2YTQwOTgiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTU2NywxNDQpIiBkPSJNMCAwQzMxLjQ4IDAgNTctMjUuNTIgNTctNTcgNTctODguNDggMzEuNDgtMTE0IDAtMTE0LTMxLjQ4LTExNC01Ny04OC40OC01Ny01Ny01Ny0yNS41Mi0zMS40OCAwIDAgMCIgZmlsbD0iI2Y3YmY3MiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxNTM5LDE3NSkiIGQ9Ik0wIDBDLTYgMC05LTQtNy0xMUw0LTQ2QzYtNTYgMTctNTYgMjAtNDZMMjctMjUgMzQtNDZDMzctNTYgNDgtNTYgNTEtNDZMNjItMTFDNjUtMiA2MCAxIDU2IDAgNTIgMCA1MC0zIDQ5LTdMNDMtMjggMzUtN0MzMyAzIDIzIDMgMjAtN0wxNC0yOCA3LTdDNS0yIDQgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTUzMiwyMDcpIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgZD0iTTAgMEg2OE0wIDEzSDY4Ii8+CjwvZz4KPC9nPgo8L3N2Zz4K',logoW:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczppbmtzY2FwZT0iaHR0cDovL3d3dy5pbmtzY2FwZS5vcmcvbmFtZXNwYWNlcy9pbmtzY2FwZSIgdmVyc2lvbj0iMS4xIiB3aWR0aD0iMTY0OSIgaGVpZ2h0PSIyNzgiIHZpZXdCb3g9IjAgMCAxNjQ5IDI3OCI+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXBfMSI+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDAsMjc4KSIgZD0iTTAgMjc4SDE2NDlWMEgwWiIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGlua3NjYXBlOmdyb3VwbW9kZT0ibGF5ZXIiIGlua3NjYXBlOmxhYmVsPSImI3hCODA4OyYjeEM3NzQ7JiN4QzVCNDsgMSI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwXzEpIj4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsOTAsMjYpIiBkPSJNMCAwSDIxQzM1LjY2NyAwIDQzLTcuNjY3IDQzLTIzVi04N0M0My0xMjUgNDgtMTQ3IDY3LTE2MiA3MS0xNjYgNzMtMTcyIDczLTE4MFYtMTk2QzczLTIxMS4zMzMgNjctMjE2IDU1LTIxMCAzNC0xOTkgMTktMTg0IDgtMTY1LTUtMTg0LTI1LTIwMC00Ni0yMTAtNTguNjY3LTIxNi02NS0yMTItNjUtMTk4Vi0xNzZDLTY1LTE2NC42NjctNjAtMTU2LTUwLTE1MC0yNi0xMzMtMjEtMTEwLTIxLTc5Vi0yM0MtMjEtNy42NjctMTQgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTg3LDI2KSIgZD0iTTAgMEgxN0MyNy40OTMgMCAzNi04LjUwNyAzNi0xOVYtMjA1QzM2LTIxNS40OTMgMjcuNDkzLTIyNCAxNy0yMjRIMEMtMTAuNDkzLTIyNC0xOS0yMTUuNDkzLTE5LTIwNVYtMTlDLTE5LTguNTA3LTEwLjQ5MyAwIDAgMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwyNTAsMjYpIiBkPSJNMCAwSDE0QzI0LjQ5MyAwIDMzLTguNTA3IDMzLTE5Vi0yMDVDMzMtMjE1LjQ5MyAyNC40OTMtMjI0IDE0LTIyNEgwQy0xMC40OTMtMjI0LTE5LTIxNS40OTMtMTktMjA1Vi0xOUMtMTktOC41MDctMTAuNDkzIDAgMCAwIiBmaWxsPSIjZmZmZmZmIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDE2Miw5NSkiIGQ9Ik0wIDBIOUMxOC45NDEgMCAyNy04LjA1OSAyNy0xOFYtMzdDMjctNDYuOTQxIDE4Ljk0MS01NSA5LTU1SDBDLTkuOTQxLTU1LTE4LTQ2Ljk0MS0xOC0zN1YtMThDLTE4LTguMDU5LTkuOTQxIDAgMCAwIiBmaWxsPSIjZmZmZmZmIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDM0NywxMzQpIiBkPSJNMCAwQzAtMjguMTY3IDEwLjUyMS01MSAyMy41LTUxIDM2LjQ3OS01MSA0Ny0yOC4xNjcgNDcgMCA0NyAyOC4xNjcgMzYuNDc5IDUxIDIzLjUgNTEgMTAuNTIxIDUxIDAgMjguMTY3IDAgME0tNTcgMEMtNTctNTkuNjQ3LTIwLjk1OS0xMDggMjMuNS0xMDggNjcuOTU5LTEwOCAxMDQtNTkuNjQ3IDEwNCAwIDEwNCA1OS42NDcgNjcuOTU5IDEwOCAyMy41IDEwOC0yMC45NTkgMTA4LTU3IDU5LjY0Ny01NyAwIiBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsNDc3LDI2KSIgZD0iTTAgMEgxOUMyOS40OTMgMCAzOC04LjUwNyAzOC0xOVYtMjA1QzM4LTIxNS40OTMgMjkuNDkzLTIyNCAxOS0yMjRIMEMtMTAuNDkzLTIyNC0xOS0yMTUuNDkzLTE5LTIwNVYtMTlDLTE5LTguNTA3LTEwLjQ5MyAwIDAgMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik01OTAgMTUxSDY5MlYxNjdINTkwWk01NDkgMjUySDU3MUM1ODMuNjY3IDI1MiA1OTAgMjQ1LjY2NyA1OTAgMjMzVjIxNUg2OTJWMjMzQzY5MiAyNDUuNjY3IDY5OC42NjcgMjUyIDcxMiAyNTJINzM0Qzc0OCAyNTIgNzU1IDI0NSA3NTUgMjMxVjEyNEM3NTUgMTEwIDc0OCAxMDMgNzM0IDEwM0g1NTBDNTM2IDEwMyA1MjkgMTEwIDUyOSAxMjRWMjMxQzUyOSAyNDUgNTM1LjY2NyAyNTIgNTQ5IDI1MiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDU0NCwxOTUpIiBkPSJNMCAwSDE5OEMyMDkuNTk4IDAgMjE5LTkuNDAyIDIxOS0yMVYtMzRDMjE5LTQ1LjU5OCAyMDkuNTk4LTU1IDE5OC01NUgwQy0xMS41OTgtNTUtMjEtNDUuNTk4LTIxLTM0Vi0yMUMtMjEtOS40MDItMTEuNTk4IDAgMCAwIiBmaWxsPSIjZmZmZmZmIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDgwNywyNSkiIGQ9Ik0wIDBIMTE1QzEyOSAwIDEzNi03IDEzNi0yMVYtMzRDMTM2LTQ4IDEyOS01NSAxMTUtNTVINDJWLTE2MEgxMTVDMTI5LTE2MCAxMzYtMTY3IDEzNi0xODFWLTE5NEMxMzYtMjA4IDEyOS0yMTUgMTE1LTIxNUgwQy0xNC42NjctMjE1LTIyLTIwOC0yMi0xOTRWLTIyQy0yMi03LjMzMy0xNC42NjcgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsOTgwLDI1KSIgZD0iTTAgMEgyMkMzMy4wNDYgMCA0Mi04Ljk1NCA0Mi0yMFYtMjA4QzQyLTIxOS4wNDYgMzMuMDQ2LTIyOCAyMi0yMjhIMEMtMTEuMDQ2LTIyOC0yMC0yMTkuMDQ2LTIwLTIwOFYtMjBDLTIwLTguOTU0LTExLjA0NiAwIDAgMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSw5MTAsMTAwKSIgZD0iTTAgMEg1NUM2NC45NDEgMCA3My04LjA1OSA3My0xOFYtMzdDNzMtNDYuOTQxIDY0Ljk0MS01NSA1NS01NUgwQy05Ljk0MS01NS0xOC00Ni45NDEtMTgtMzdWLTE4Qy0xOC04LjA1OS05Ljk0MSAwIDAgMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik0xMDk3IDkzSDExMjRWMTk4SDEwOTdaTTEwNjAgMjUzSDExNjRDMTE3OC42NjcgMjUzIDExODYgMjQ1LjY2NyAxMTg2IDIzMVY1OUMxMTg2IDQ1IDExNzguNjY3IDM4IDExNjQgMzhIMTA2MEMxMDQ1LjMzMyAzOCAxMDM4IDQ1IDEwMzggNTlWMjMxQzEwMzggMjQ1LjY2NyAxMDQ1LjMzMyAyNTMgMTA2MCAyNTMiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxMjI0LDI1KSIgZD0iTTAgMEgyM0MzNC4wNDYgMCA0My04Ljk1NCA0My0yMFYtMjA4QzQzLTIxOS4wNDYgMzQuMDQ2LTIyOCAyMy0yMjhIMEMtMTEuMDQ2LTIyOC0yMC0yMTkuMDQ2LTIwLTIwOFYtMjBDLTIwLTguOTU0LTExLjA0NiAwIDAgMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwwLDI3OCkiIGQ9Ik0xMTY2IDE3OEgxMjMxVjEyMUgxMTY2WiIgZmlsbD0iI2ZmZmZmZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxMzAyLDI1KSIgZD0iTTAgMEgxOUMzMy42NjcgMCA0MS03LjMzMyA0MS0yMlYtMTYwSDEwM0MxMTcuNjY3LTE2MCAxMjUtMTY3LjMzMyAxMjUtMTgyVi0xOTRDMTI1LTIwOCAxMTcuNjY3LTIxNSAxMDMtMjE1SDBDLTE0LTIxNS0yMS0yMDgtMjEtMTk0Vi0yMkMtMjEtNy4zMzMtMTQgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTQ1NiwyNSkiIGQ9Ik0wIDBIMjFDMzIuMDQ2IDAgNDEtOC45NTQgNDEtMjBWLTIwOEM0MS0yMTkuMDQ2IDMyLjA0Ni0yMjggMjEtMjI4SDBDLTExLjA0Ni0yMjgtMjAtMjE5LjA0Ni0yMC0yMDhWLTIwQy0yMC04Ljk1NC0xMS4wNDYgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTU2NywxNDQpIiBkPSJNMCAwQzMxLjQ4IDAgNTctMjUuNTIgNTctNTcgNTctODguNDggMzEuNDgtMTE0IDAtMTE0LTMxLjQ4LTExNC01Ny04OC40OC01Ny01Ny01Ny0yNS41Mi0zMS40OCAwIDAgMCIgZmlsbD0iI2Y3YmY3MiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwxNTM5LDE3NSkiIGQ9Ik0wIDBDLTYgMC05LTQtNy0xMUw0LTQ2QzYtNTYgMTctNTYgMjAtNDZMMjctMjUgMzQtNDZDMzctNTYgNDgtNTYgNTEtNDZMNjItMTFDNjUtMiA2MCAxIDU2IDAgNTIgMCA1MC0zIDQ5LTdMNDMtMjggMzUtN0MzMyAzIDIzIDMgMjAtN0wxNC0yOCA3LTdDNS0yIDQgMCAwIDAiIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMTUzMiwyMDcpIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgZD0iTTAgMEg2OE0wIDEzSDY4Ii8+CjwvZz4KPC9nPgo8L3N2Zz4K'},
+ {id:'plan-the-money',logo:'assets/planthemoney-logo.svg',logoW:'assets/planthemoney-logo-white.svg',en:'PLAN THE MONEY',ko:'플랜 더 머니',mk:'PM',c:'#3b82f6',live:false,
+  field:'사업자 세금관리 및 세액 예측 플랫폼',msg:'미리 계산하고, 현명하게 계획하다.',
+  desc:'사업자가 복잡한 세금 일정을 쉽게 관리하고, 앞으로 납부해야 할 세금을 미리 예측할 수 있도록 지원하는 플랫폼입니다.',
+  groups:[{t:'세액 예측',items:['부가가치세 예상 세액 계산','종합소득세 예상 세액 계산','법인세 예상 세액 계산','매출 및 비용 데이터를 활용한 세액 분석']},
+          {t:'세금 관리',items:['월별 세금 관리 리포트','세금 신고 및 납부 일정 알림','사업자별 세금 납부 계획 관리']}],
+  tiers:true},
+ {id:'make-the-work',logo:'assets/makethework-logo.svg',logoW:'assets/makethework-logo-white.svg',en:'MAKE THE WORK',ko:'메이크 더 워크',mk:'MW',c:'#0ea5e9',live:true,
+  field:'업종별 특화 업무관리 프로그램 및 IT 솔루션',msg:'업무에 맞는 시스템을 만들다.',
+  desc:'업종마다 다른 업무 방식과 운영 환경을 분석해 업무 효율을 높이는 맞춤형 프로그램을 개발합니다. 세무사무소 업무관리 프로그램을 시작으로 다양한 업종으로 확장합니다.',
+  groups:[{t:'세무사무소 업무관리 프로그램',items:['거래처 및 담당자 관리','직원별 업무 배분 및 진행 상황 관리','세무 신고 일정 관리','직원별 업무량 및 생산성 분석','기장료 및 미수금 관리','CMS 출금 및 실패 내역 관리','거래처별 매출 및 수익성 분석','팀별 매출 · 업무량 · 수익성 관리','대표자 경영 대시보드']},
+          {t:'업종별 업무관리 솔루션',soon:true,items:['건설업 업무관리','병의원 업무관리','제조업 업무관리','광고회사 업무관리','기타 전문 업종별 맞춤형 솔루션']}],
+  cta:{label:'도입 문의하기',href:'#contact',type:'서비스 이용 문의'}},
+ {id:'play-the-content',logo:'assets/playthecontent-logo.svg',logoW:'assets/playthecontent-logo-white.svg',en:'PLAY THE CONTENT',ko:'플레이 더 콘텐츠',mk:'PC',c:'#f2643d',live:false,
+  field:'모바일 게임 및 디지털 콘텐츠 제작',msg:'새로운 즐거움과 경험을 만들다.',
+  desc:'다양한 아이디어를 바탕으로 모바일 게임과 디지털 콘텐츠를 개발하고, 새로운 즐거움과 경험을 제공합니다.',
+  groups:[{t:'콘텐츠 방향',items:['모바일 게임 개발','사업 운영 시뮬레이션 게임','연말정산 및 절세 관련 교육형 게임','디지털 콘텐츠 기획 및 제작','신규 게임 및 콘텐츠 IP 개발']}]},
+ {id:'marketing-the-business',logo:'assets/marketingthebusiness-logo.svg',logoW:'assets/marketingthebusiness-logo-white.svg',en:'MARKETING THE BUSINESS',ko:'마케팅 더 비즈니스',mk:'MB',c:'#e11d74',live:true,
+  field:'홈페이지 제작 및 종합 마케팅',msg:'기업의 시작부터 성장까지, 디지털 비즈니스의 모든 것.',
+  desc:'기업과 브랜드가 시장에서 경쟁력을 확보할 수 있도록 홈페이지 제작부터 브랜딩, 광고, 홍보까지 통합적인 서비스를 제공합니다.',
+  groups:[{t:'홈페이지 제작',items:['기업 공식 홈페이지 제작','브랜드 및 서비스 소개 홈페이지','반응형 웹사이트 제작','랜딩페이지 및 이벤트 페이지 제작','홈페이지 유지보수 및 관리']},
+          {t:'온라인 마케팅',items:['검색광고 및 디스플레이 광고','SNS 광고 및 채널 운영','온라인 광고 캠페인 기획 및 운영']},
+          {t:'브랜드 마케팅',items:['브랜드 전략 및 포지셔닝','브랜드 아이덴티티 기획','기업 및 서비스 홍보 전략']},
+          {t:'콘텐츠 제작',items:['홍보 이미지 및 영상 제작','블로그 및 SNS 콘텐츠 제작','광고 소재 및 상세페이지 제작']},
+          {t:'마케팅 컨설팅',items:['기업별 마케팅 전략 수립','고객 유입 및 전환율 분석','광고 성과 분석 및 개선']}],
+  cta:{label:'제작 · 마케팅 문의하기',href:'#contact',type:'홈페이지 제작 및 마케팅 문의'}}
+];
+const V=[
+ ['INNOVATION','새로운 가능성을 발견하는 혁신','<path d="M20 4v6M20 30v6M4 20h6M30 20h6M9 9l4 4M27 27l4 4M31 9l-4 4M13 27l-4 4"/><circle cx="20" cy="20" r="6"/>'],
+ ['EXPERTISE','전문성을 바탕으로 한 신뢰','<path d="M20 4l13 5v10c0 8-6 14-13 17C13 33 7 27 7 19V9z"/><path d="M14 20l4 4 8-8"/>'],
+ ['CONNECTION','다양한 사업과 기술의 연결','<circle cx="10" cy="20" r="5"/><circle cx="30" cy="10" r="5"/><circle cx="30" cy="30" r="5"/><path d="M15 18l10-6M15 22l10 6"/>'],
+ ['GROWTH','지속적인 발전과 성장','<path d="M5 33l10-10 7 7L35 14"/><path d="M26 14h9v9"/>']
+];
+const N=[
+ {cat:'신규 서비스',t:'SAVE THE MONEY 환급여부 조회 서비스 운영',d:'카카오톡 간편인증으로 최근 5년간 돌려받지 못한 환급금이 있는지 약 3분 만에 확인할 수 있습니다.',b:'save-the-money'},
+ {cat:'기업 소식',t:'가치창출 공식 홈페이지 오픈',d:'다섯 개 사업 브랜드를 한 곳에서 소개하는 공식 홈페이지를 열었습니다.'},
+ {cat:'사업 현황',t:'MAKE THE WORK, 세무사무소 업무관리 프로그램부터',d:'거래처 · 업무 배분 · 신고 일정 · 미수금 관리까지 세무사무소 업무를 하나로 연결합니다.',b:'make-the-work'},
+ {cat:'사업 현황',t:'PLAN THE MONEY 세액 예측 플랫폼 준비 중',d:'부가가치세 · 종합소득세 · 법인세 예상 세액과 납부 일정을 미리 관리하는 플랫폼을 준비하고 있습니다.',b:'plan-the-money'},
+ {cat:'공지사항',t:'홈페이지 제작 및 마케팅 상담 접수',d:'MARKETING THE BUSINESS에서 홈페이지 제작과 온라인 마케팅 상담을 받고 있습니다.',b:'marketing-the-business'}
+];
+const byId=Object.fromEntries(B.map(b=>[b.id,b]));
+const $=i=>document.getElementById(i);
+const pill=b=>b.live?'<span class="pill live">운영 중</span>':'<span class="pill soon">준비 중</span>';
+const card=b=>`<a class="bcard" href="#${b.id}" style="--bc:${b.c}"><div class="top"><span class="mk">${b.mk}</span>${pill(b)}</div><div>${b.logo?`<img class="blogo" src="${b.logo}" alt="${b.ko} 로고">`:''}<h3>${b.en}</h3><div class="ko">${b.ko}</div></div><div class="field">${b.field}</div><p>${b.msg}</p><span class="more">자세히 보기 →</span></a>`;
+const vals=()=>V.map(v=>`<div class="val"><svg viewBox="0 0 40 40" aria-hidden="true">${v[2]}</svg><h3>${v[0]}</h3><p>${v[1]}</p></div>`).join('');
+const news=n=>`<div class="news"><span class="cat">${n.cat}</span><div><h3>${n.t}</h3><p>${n.d}</p></div>${n.b?`<a class="pill soon" href="#${n.b}">브랜드 보기</a>`:'<span></span>'}</div>`;
+
+$('homeBrands').innerHTML=B.map(card).join('');
+$('bizBrands').innerHTML=B.map(card).join('');
+$('ddList').innerHTML=B.map(b=>`<a href="#${b.id}" style="--bc:${b.c}"><span class="mk">${b.mk}</span>${b.en}</a>`).join('');
+$('footBrands').innerHTML=B.map(b=>`<li><a href="#${b.id}">${b.en}</a></li>`).join('');
+$('homeValues').innerHTML=$('aboutValues').innerHTML=$('valValues').innerHTML=vals();
+$('homeNews').innerHTML=N.slice(0,3).map(news).join('');
+$('ct-brand').innerHTML+=B.map(b=>`<option>${b.en}</option>`).join('');
+
+const cats=['전체','기업 소식','신규 서비스','사업 현황','공지사항'];
+const drawNews=c=>{
+  $('filters').innerHTML=cats.map(x=>`<button type="button" class="${x===c?'on':''}" data-c="${x}">${x}</button>`).join('');
+  $('newsAll').innerHTML=N.filter(n=>c==='전체'||n.cat===c).map(news).join('');
+};
+drawNews('전체');
+$('filters').addEventListener('click',e=>{const c=e.target.dataset.c;if(c)drawNews(c)});
+
+/* hero network */
+const net=()=>{
+  const cx=250,cy=260,R=185;
+  const pts=B.map((b,i)=>{const a=(-90+i*360/B.length)*Math.PI/180;return {b,x:cx+R*Math.cos(a),y:cy+R*Math.sin(a)}});
+  let s='<polygon points="'+pts.map(p=>p.x.toFixed(1)+','+p.y.toFixed(1)).join(' ')+'" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>';
+  s+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="rgba(255,255,255,.06)"/>`;
+  pts.forEach(p=>{s+=`<line x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="rgba(255,255,255,.18)"/><line class="flow" x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="#c4a7ff" stroke-width="2"/>`});
+  s+=`<circle class="ring" cx="${cx}" cy="${cy}" r="70" fill="none" stroke="#c4a7ff" stroke-width="2"/>`;
+  s+=`<circle cx="${cx}" cy="${cy}" r="70" fill="#2b1a55" stroke="#c4a7ff" stroke-width="2"/>`;
+  s+=`<text x="${cx}" y="${cy-4}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">VALUE</text><text x="${cx}" y="${cy+20}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">CREATION</text>`;
+  pts.forEach((p,i)=>{
+    const below=p.y>=cy-20, ly=below?p.y+56:p.y-62, w=p.b.en.split(' '), k=Math.ceil(w.length/2), l1=w.slice(0,k).join(' '), l2=w.slice(k).join(' ');
+    s+=`<a href="#${p.b.id}" aria-label="${p.b.en}"><circle class="ring" cx="${p.x}" cy="${p.y}" r="34" fill="none" stroke="${p.b.c}" stroke-width="2" style="animation-delay:${i*.5}s"/><circle class="node" cx="${p.x}" cy="${p.y}" r="34" fill="${p.b.c}"/><text x="${p.x}" y="${p.y+6}" text-anchor="middle" fill="#fff" font-size="17" font-weight="800">${p.b.mk}</text><text class="lbl" x="${p.x}" y="${ly}" text-anchor="middle" fill="rgba(255,255,255,.88)" font-size="14" font-weight="700" letter-spacing=".5"><tspan x="${p.x}">${l1}</tspan><tspan x="${p.x}" dy="1.2em">${l2}</tspan></text></a>`;
+  });
+  $('net').innerHTML=s;
+};
+net();
+
+/* brand page */
+let pendingType='';
+const brandPage=b=>{
+  const others=B.filter(x=>x!==b).map(x=>`<a href="#${x.id}" style="--bc:${x.c}"><span class="mk">${x.mk}</span>${x.en}</a>`).join('');
+  const cta=b.cta?`<a class="btn btn-b" href="${b.cta.href}" ${b.cta.ext?'target="_blank" rel="noopener"':''} ${b.cta.type?`data-type="${b.cta.type}" data-brand="${b.en}"`:''}>${b.cta.label} →</a>`:'';
+  const feat=b.feat?`<div class="feat">${b.feat.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`:'';
+  const tiers=b.tiers?`<div class="grp" style="margin-top:20px"><h3>이용 방식</h3><div class="tiers"><span class="f">무료 기본 서비스</span><span>BASIC</span><span>STANDARD</span><span>PREMIUM</span><span>기업 · 세무사무소 B2B</span></div></div>`:'';
+  $('v-brand').innerHTML=`
+  <div class="bhero" style="--bc:${b.c}"><div class="wrap">
+    <a class="back" href="#business">← BUSINESS</a>
+    ${b.logoW?`<img class="blogo" src="${b.logoW}" alt="${b.ko} 로고">`:''}<div class="id">${b.logoW?'':`<span class="mk lg">${b.mk}</span>`}<div><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><h1>${b.en}</h1>${pill(b)}</div><div class="sub">${b.ko} · ${b.field}</div></div></div>
+    <blockquote>"${b.msg}"</blockquote>
+    <p class="desc">${b.desc}</p>
+    <div class="acts">${cta}<a class="btn btn-line" href="#contact" data-type="서비스 이용 문의" data-brand="${b.en}">문의하기</a></div>
+  </div></div>
+  <section style="--bc:${b.c}"><div class="wrap">
+    ${feat}
+    <span class="kicker" style="color:${b.c}">Service</span><h2 style="margin-bottom:36px">주요 서비스</h2>
+    <div class="ggrid">${b.groups.map(g=>`<div class="grp"><h3>${g.t}${g.soon?'<span class="pill soon">확장 예정</span>':''}</h3><ul>${g.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('')}</div>
+    ${tiers}
+  </div></section>
+  <section style="background:var(--soft);padding:72px 0"><div class="wrap"><span class="kicker">Other Brands</span><h2 style="font-size:28px">가치창출의 다른 브랜드</h2><div class="others">${others}</div></div></section>`;
+};
+
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-type]');
+  if(a){pendingType=a.dataset.type;$('ct-type').value=a.dataset.type;if(a.dataset.brand)$('ct-brand').value=a.dataset.brand;}
+});
+
+/* router */
+const views=['home','about','business','our-value','news','contact','privacy','terms'];
+const route=()=>{
+  const h=location.hash.slice(1)||'home';
+  let v=views.includes(h)?h:byId[h]?'brand':'home';
+  if(v==='brand')brandPage(byId[h]);
+  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+  const nav=v==='brand'?'business':v;
+  document.querySelectorAll('.menu [data-r]').forEach(x=>x.classList.toggle('on',x.dataset.r===nav));
+  $('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');
+  window.scrollTo(0,0);
+};
+addEventListener('hashchange',route);route();
+
+$('burger').addEventListener('click',()=>{const o=$('menu').classList.toggle('open');$('burger').setAttribute('aria-expanded',o)});
+
+/* contact */
+$('cform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const need=[['ct-name','이름'],['ct-phone','연락처'],['ct-msg','문의 내용']].filter(([i])=>!$(i).value.trim());
+  if(need.length){$('ct-err').textContent=need.map(n=>n[1]).join(', ')+'을(를) 입력해 주세요.';$(need[0][0]).focus();return}
+  if(!$('ct-agree').checked){$('ct-err').textContent='개인정보 처리방침에 동의해 주세요.';return}
+  $('ct-err').textContent='';
+  const t=`[${$('ct-type').value}] ${$('ct-brand').value}\n이름: ${$('ct-name').value}\n회사명: ${$('ct-company').value||'-'}\n연락처: ${$('ct-phone').value}\n이메일: ${$('ct-email').value||'-'}\n\n${$('ct-msg').value}`;
+  $('done-text').textContent=t;$('done').classList.add('on');
+});
+$('copyBtn').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('done-text').textContent);$('copyBtn').textContent='복사됨'}catch(err){$('copyBtn').textContent='복사할 수 없어요. 직접 선택해 복사해 주세요'}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
