@@ -56,7 +56,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 .burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto}
 
 /* marks */
-.mk.app{width:40px;height:40px;border-radius:22.5%;background:none;object-fit:contain;box-shadow:0 3px 8px rgba(15,23,42,.14)}
+.mk.app{width:48px;height:48px;border-radius:22.5%;background:#fff;object-fit:contain;box-shadow:0 2px 8px rgba(15,23,42,.13),0 0 0 1px rgba(15,23,42,.05)}
 .mk{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--bc);color:#fff;font-weight:800;font-size:13px;letter-spacing:.02em}
 .mk.lg{width:64px;height:64px;border-radius:18px;font-size:22px}
 .pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
@@ -639,7 +639,8 @@ const N=[
 const byId=Object.fromEntries(B.map(b=>[b.id,b]));
 const $=i=>document.getElementById(i);
 const pill=b=>b.live?'<span class="pill live">운영 중</span>':'<span class="pill soon">준비 중</span>';
-const mk=(b,c='')=>`<img class="mk app ${c}" src="assets/${b.id.replace(/-/g,'')}-app.svg" alt="" aria-hidden="true">`;
+const appIcon=b=>`assets/${b.id.replace(/-/g,'')}-app.svg`;
+const mk=(b,c='')=>`<img class="mk app ${c}" src="${appIcon(b)}" alt="" aria-hidden="true">`;
 const card=b=>`<a class="bcard" href="#${b.id}" style="--bc:${b.c}"><div class="top">${mk(b)}${pill(b)}</div><div>${b.logo?`<img class="blogo" src="${b.logo}" alt="${b.ko} 로고">`:''}<h3>${b.en}</h3><div class="ko">${b.ko}</div></div><div class="field">${b.field}</div><p>${b.msg}</p><span class="more">자세히 보기 →</span></a>`;
 const vals=()=>V.map(v=>`<div class="val"><svg viewBox="0 0 40 40" aria-hidden="true">${v[2]}</svg><h3>${v[0]}</h3><p>${v[1]}</p></div>`).join('');
 const news=n=>`<div class="news"><span class="cat">${n.cat}</span><div><h3>${n.t}</h3><p>${n.d}</p></div>${n.b?`<a class="pill soon" href="#${n.b}">브랜드 보기</a>`:'<span></span>'}</div>`;
@@ -672,7 +673,7 @@ const net=()=>{
   s+=`<text x="${cx}" y="${cy-4}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">VALUE</text><text x="${cx}" y="${cy+20}" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">CREATION</text>`;
   pts.forEach((p,i)=>{
     const below=p.y>=cy-20, ly=below?p.y+56:p.y-62, w=p.b.en.split(' '), k=Math.ceil(w.length/2), l1=w.slice(0,k).join(' '), l2=w.slice(k).join(' ');
-    s+=`<a href="#${p.b.id}" aria-label="${p.b.en}"><circle class="ring" cx="${p.x}" cy="${p.y}" r="34" fill="none" stroke="${p.b.c}" stroke-width="2" style="animation-delay:${i*.5}s"/><image class="node" href="assets/${p.b.id.replace(/-/g,'')}-app.svg" x="${p.x-32}" y="${p.y-32}" width="64" height="64"/><text class="lbl" x="${p.x}" y="${ly}" text-anchor="middle" fill="rgba(255,255,255,.88)" font-size="14" font-weight="700" letter-spacing=".5"><tspan x="${p.x}">${l1}</tspan><tspan x="${p.x}" dy="1.2em">${l2}</tspan></text></a>`;
+    s+=`<a href="#${p.b.id}" aria-label="${p.b.en}"><circle class="ring" cx="${p.x}" cy="${p.y}" r="34" fill="none" stroke="${p.b.c}" stroke-width="2" style="animation-delay:${i*.5}s"/><image class="node" href="${appIcon(p.b)}" x="${p.x-32}" y="${p.y-32}" width="64" height="64"/><text class="lbl" x="${p.x}" y="${ly}" text-anchor="middle" fill="rgba(255,255,255,.88)" font-size="14" font-weight="700" letter-spacing=".5"><tspan x="${p.x}">${l1}</tspan><tspan x="${p.x}" dy="1.2em">${l2}</tspan></text></a>`;
   });
   $('net').innerHTML=s;
 };
