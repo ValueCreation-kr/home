@@ -145,6 +145,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 .bhero .pill.soon{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.3)}
 .bhero .btn-b{background:var(--bc);color:#fff}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.ggrid.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .grp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
 .grp h3{font-size:19px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .grp ul{list-style:none;margin-top:18px;display:grid;gap:10px}
@@ -604,12 +605,13 @@ const B=[
           {t:'세금 관리',items:['월별 세금 관리 리포트','세금 신고 및 납부 일정 알림','사업자별 세금 납부 계획 관리']}],
   tiers:true},
  {id:'make-the-work',logo:'assets/makethework-logo.svg',logoW:'assets/makethework-logo-white.svg',en:'MAKE THE WORK',ko:'메이크 더 워크',mk:'MW',c:'#0ea5e9',live:true,
-  field:'고객 맞춤형 사내 업무관리 프로그램',msg:'우리 회사 방식 그대로, 업무에 맞는 시스템을 만들다.',
-  desc:'고객의 사업 구조와 일하는 방식을 분석해, 그 회사에 꼭 맞는 사내 업무관리 프로그램을 퍼스널 맞춤으로 만들어드립니다. 기성 프로그램에 업무를 맞추는 대신, 회사의 방식에 프로그램을 맞춥니다.',
-  groups:[{t:'퍼스널 맞춤 제작',items:['사업 구조 · 업무 방식 진단','회사에 필요한 기능만 골라 맞춤 설계','지금의 업무 흐름 그대로 옮긴 화면 구성','직원 · 팀 · 대표자별 권한과 화면 구성','사용하면서 필요한 기능 추가 · 개선']},
-          {t:'맞춤 제작 사례 · 세무사무소 업무관리',items:['거래처 및 담당자 관리','직원별 업무 배분 및 진행 상황 관리','세무 신고 일정 관리','직원별 업무량 및 생산성 분석','기장료 및 미수금 관리','CMS 출금 및 실패 내역 관리','거래처별 매출 및 수익성 분석','팀별 매출 · 업무량 · 수익성 관리','대표자 경영 대시보드']},
-          {t:'업종별 맞춤 제작',soon:true,items:['건설업 사내 업무관리','병의원 사내 업무관리','제조업 사내 업무관리','광고회사 사내 업무관리','그 밖의 업종도 사업 방식에 맞춰 제작']}],
-  cta:{label:'맞춤 제작 문의하기',href:'#contact',type:'서비스 이용 문의'}},
+  field:'모듈형 맞춤 사내 업무관리 프로그램',msg:'기본 틀 위에, 우리 회사에 필요한 기능만 더하다.',
+  desc:'모든 회사에 필요한 기본 업무관리 틀을 바탕으로, 사업과 일하는 방식에 맞는 기능 모듈을 골라 더하는 모듈형 사내 업무관리 프로그램입니다. 필요한 기능으로 가볍게 시작하고, 회사가 커지는 만큼 모듈을 추가할 수 있습니다.',
+  groups:[{t:'기본 업무관리 틀',items:['거래처 · 고객 관리','직원 · 팀 · 권한 관리','업무 배분 및 진행 상황 관리','일정 · 마감 관리','대표자 경영 대시보드']},
+          {t:'선택 모듈 · 필요한 기능만 더하기',items:['매출 · 수익성 분석 모듈','청구 · 미수금 관리 모듈','CMS 출금 및 실패 내역 관리 모듈','직원별 업무량 · 생산성 분석 모듈','팀별 매출 · 업무량 · 수익성 모듈','업종별 전용 모듈']},
+          {t:'모듈 조합 사례 · 세무사무소',items:['기본 업무관리 틀','세무 신고 일정 관리 모듈','기장료 · 미수금 관리 모듈','CMS 출금 및 실패 내역 관리 모듈','거래처별 매출 · 수익성 분석 모듈','직원별 업무량 · 생산성 분석 모듈']},
+          {t:'업종별 모듈 확장',soon:true,items:['건설업 전용 모듈','병의원 전용 모듈','제조업 전용 모듈','광고회사 전용 모듈','그 밖의 업종도 사업 방식에 맞춰 모듈 제작']}],
+  cta:{label:'모듈 구성 문의하기',href:'#contact',type:'서비스 이용 문의'}},
  {id:'play-the-content',logo:'assets/playthecontent-logo.svg',logoW:'assets/playthecontent-logo-white.svg',en:'PLAY THE CONTENT',ko:'플레이 더 콘텐츠',mk:'PC',c:'#f2643d',live:false,
   field:'모바일 게임 및 디지털 콘텐츠 제작',msg:'새로운 즐거움과 경험을 만들다.',
   desc:'다양한 아이디어를 바탕으로 모바일 게임과 디지털 콘텐츠를 개발하고, 새로운 즐거움과 경험을 제공합니다.',
@@ -633,7 +635,7 @@ const V=[
 const N=[
  {cat:'신규 서비스',t:'SAVE THE MONEY 경정청구 예상 환급액 검증 서비스 운영',d:'카카오톡 간편인증으로 최근 5년간 돌려받지 못한 세금의 예상 환급액을 약 3분 만에 검증받을 수 있습니다.',b:'save-the-money'},
  {cat:'기업 소식',t:'가치창출 공식 홈페이지 오픈',d:'다섯 개 사업 브랜드를 한 곳에서 소개하는 공식 홈페이지를 열었습니다.'},
- {cat:'사업 현황',t:'MAKE THE WORK, 고객 맞춤형 사내 업무관리 프로그램',d:'회사마다 다른 업무 방식에 맞춰 만드는 퍼스널 맞춤 프로그램. 첫 사례인 세무사무소 업무관리 프로그램은 거래처 · 업무 배분 · 신고 일정 · 미수금 관리를 하나로 연결합니다.',b:'make-the-work'},
+ {cat:'사업 현황',t:'MAKE THE WORK, 모듈형 맞춤 사내 업무관리 프로그램',d:'기본 업무관리 틀에 필요한 기능 모듈을 골라 더하는 방식. 첫 사례인 세무사무소는 신고 일정 · 미수금 · CMS · 수익성 분석 모듈을 조합해 하나로 연결합니다.',b:'make-the-work'},
  {cat:'사업 현황',t:'PLAN THE MONEY 세액 예측 플랫폼 준비 중',d:'부가가치세 · 종합소득세 · 법인세 예상 세액과 납부 일정을 미리 관리하는 플랫폼을 준비하고 있습니다.',b:'plan-the-money'},
  {cat:'공지사항',t:'홈페이지 제작 및 마케팅 상담 접수',d:'MARKETING THE BUSINESS에서 홈페이지 제작과 온라인 마케팅 상담을 받고 있습니다.',b:'marketing-the-business'}
 ];
@@ -698,7 +700,7 @@ const brandPage=b=>{
   <section style="--bc:${b.c}"><div class="wrap">
     ${feat}
     <span class="kicker" style="color:${b.c}">Service</span><h2 style="margin-bottom:36px">주요 서비스</h2>
-    <div class="ggrid">${b.groups.map(g=>`<div class="grp"><h3>${g.t}${g.soon?'<span class="pill soon">확장 예정</span>':''}</h3><ul>${g.items.map(i=>i.endsWith('*')?`<li class="req"><span>${i.slice(0,-1)}<b class="star" aria-hidden="true">*</b></span></li>`:`<li>${i}</li>`).join('')}</ul>${g.note?`<ul class="gnote">${g.note.map(n=>`<li>${n}</li>`).join('')}</ul>`:''}</div>`).join('')}</div>
+    <div class="ggrid${b.groups.length===4?' g4':''}">${b.groups.map(g=>`<div class="grp"><h3>${g.t}${g.soon?'<span class="pill soon">확장 예정</span>':''}</h3><ul>${g.items.map(i=>i.endsWith('*')?`<li class="req"><span>${i.slice(0,-1)}<b class="star" aria-hidden="true">*</b></span></li>`:`<li>${i}</li>`).join('')}</ul>${g.note?`<ul class="gnote">${g.note.map(n=>`<li>${n}</li>`).join('')}</ul>`:''}</div>`).join('')}</div>
     ${tiers}
   </div></section>
   <section style="background:var(--soft);padding:72px 0"><div class="wrap"><span class="kicker">Other Brands</span><h2 style="font-size:28px">가치창출의 다른 브랜드</h2><div class="others">${others}</div></div></section>`;
