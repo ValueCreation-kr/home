@@ -582,7 +582,7 @@ footer a:hover{color:#fff}
       </ul></div>
     </div>
     <div class="copy">
-      <span>© 2026 VALUE CREATION. All rights reserved.</span>
+      <span>© <span id="cy">2026</span> VALUE CREATION. All rights reserved.</span>
       <span><a href="#privacy" style="color:#fff;font-weight:700">개인정보 처리방침</a> · <a href="#terms">이용약관</a></span>
     </div>
   </div>
@@ -641,6 +641,7 @@ const N=[
 ];
 const byId=Object.fromEntries(B.map(b=>[b.id,b]));
 const $=i=>document.getElementById(i);
+$('cy').textContent=Math.max(2026,new Date().getFullYear());
 const pill=b=>b.live?'<span class="pill live">운영 중</span>':'<span class="pill soon">준비 중</span>';
 const appIcon=b=>`assets/${b.id.replace(/-/g,'')}-app.svg`;
 const mk=(b,c='')=>`<img class="mk app ${c}" src="${appIcon(b)}" alt="" aria-hidden="true">`;
